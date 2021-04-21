@@ -136,3 +136,69 @@ Sorting by header type
 [ft_isprint]: # "onetwo"
 [ft_tolower]: # "onetwo"
 [ft_toupper]: # "onetwo"
+
+## Conv
+
+| Name	| Description		|
+| ----	| -----------		|
+| [atoi][ft_atoi]		| Check if character is lowercase letter|
+| [itoa][ft_itoa]		| Check if character is lowercase letter|
+| [utoa][ft_utoa]		| Check if character is lowercase letter|
+| [xtoa][ft_xtoa]		| Check if character is lowercase letter|
+| [iwtoa][ft_iwtoa]		| Check if character is lowercase letter|
+| [tochar][ft_tochar]		| Check if character is lowercase letter|
+| [utochar][ft_utochar]		| Check if character is lowercase letter|
+| [xtochar][ft_xtochar]		| Check if character is lowercase letter|
+| [nbrcpy][ft_nbrcpy]		| Check if character is lowercase letter|
+| [unbrcpy][ft_unbrcpy]		| Check if character is lowercase letter|
+| [xnbrcpy][ft_xnbrcpy]		| Check if character is lowercase letter|
+
+[ft_atoi]: # "toi"
+[ft_itoa]: # "toi"
+[ft_utoa]: # "toi"
+[ft_xtoa]: # "toi"
+[ft_iwtoa]: # "toi"
+[ft_tochar]: # "toi"
+[ft_utochar]: # "toi"
+[ft_xtochar]: # "toi"
+[ft_nbrcpy]: # "toi"
+[ft_unbrcpy]: # "toi"
+[ft_xnbrcpy]: # "toi"
+
+## Lst
+
+| Name	| Description		|
+| ----	| -----------		|
+| [lstadd_back][ft_lstadd_back]		| Check if character is lowercase letter|
+| [lstadd_front][ft_lstadd_front]	| Check if character is lowercase letter|
+| [lstclear][ft_lstclear]			| Check if character is lowercase letter|
+| [lstdelone][ft_lstdelone]			| Check if character is lowercase letter|
+| [lstiter][ft_lstiter]				| Check if character is lowercase letter|
+| [lstlast][ft_lstlast]				| Check if character is lowercase letter|
+| [lstmap][ft_lstmap]				| Check if character is lowercase letter|
+| [lstnew][ft_lstnew]				| Check if character is lowercase letter|
+| [lstsize][ft_lstsize]				| Check if character is lowercase letter|
+
+[ft_lstadd_back]: # "lst"
+[ft_lstadd_front]: # "lst"
+[ft_lstclear]: # "lst"
+[ft_lstdelone]: # "lst"
+[ft_lstiter]: # "lst"
+[ft_lstlast]: # "lst"
+[ft_lstmap]: # "lst"
+[ft_lstnew]: # "lst"
+[ft_lstsize]: # "lst"
+
+## Math
+
+| Name	| Description		|
+| ----	| -----------		|
+| [abs][ft_abs]				| Check if character is lowercase letter|
+| [nbrlen][ft_nbrlen]		| Check if character is lowercase letter|
+| [unbrlen][ft_unbrlen]		| Check if character is lowercase letter|
+| [xnbrlen][ft_xnbrlen]		| Check if character is lowercase letter|
+
+[ft_abs]: # "math"
+[ft_nbrlen]: # "math"
+[ft_unbrlen]: # "math"
+[ft_xnbrlen]: # "math"
