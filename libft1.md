@@ -7,41 +7,41 @@ Sorting by header type
 
 | Name	| Description	| 
 | ----	| -----------	| 
-| [bzero][ft_bzero]		| The cat run away from the water man |
-| [memset][ft_memset]	| The cat run away from the water man |
-| [memcpy][ft_memcpy]	| The cat run away from the water man |
-| [memccpy][ft_memccpy]	| The cat run away from the water man |
-| [memmove][ft_memmove]	| The cat run away from the water man |
-| [memcmp][ft_memcmp]	| The cat run away from the water man |
-| [memchr][ft_memchr]	| The cat run away from the water man |
-| [memdel][ft_memdel]	| The cat run away from the water man |
+| [bzero][ft_bzero]		| Erases the data in the **n** bytes of the memory, by write zeros('\0') to that area. |
+| [memset][ft_memset]	| Fills the data in the **n** bytes of the memory, by write **c** type to that area. |
+| [memcpy][ft_memcpy]	| Copies **n** bytes of the memory from source to dest |
+| [memccpy][ft_memccpy]	| Copies **n** bytes of the memory from source to dest, stops if the **c** type is found |
+| [memmove][ft_memmove]	| Copies **n** bytes of the memory from source to dest, the copy is done in reverse order to avoid overlapping |
+| [memcmp][ft_memcmp]	| Compares **n** bytes of the memory areas in **s1** and **s2** |
+| [memchr][ft_memchr]	| Scans **n** bytes of the memory for the first instance of **c** type. Returns a pointer to the matching byte or NULL if **c** is not found. |
+| [memdel][ft_memdel]	| Free the given memory and then puts the pointer to NULL |
 | ---- --- -- -| |
-| [strcpy][ft_strcpy]	| The cat run away from the water man |
-| [strcat][ft_strcat]	| The cat run away from the water man |
-| [strlcpy][ft_strlcpy]	| The cat run away from the water man |
-| [strlcat][ft_strlcat]	| The cat run away from the water man |
-| [strncat][ft_strncat]	| The cat run away from the water man |
-| [strncpy][ft_strncpy]	| The cat run away from the water man |
-| [strcmp][ft_strcmp]	| The cat run away from the water man |
-| [strncmp][ft_strncmp]	| The cat run away from the water man |
+| [strcpy][ft_strcpy]	| Copies the string from source to dest |
+| [strcat][ft_strcat]	| Appends the string source to the dest string |
+| [strncpy][ft_strncpy]	| Copies **n** bytes of the string from source to dest |
+| [strncat][ft_strncat]	| Appends **n** bytes of the source string to the dest string |
+| [strlcpy][ft_strlcpy]	| Copies **size -1**(reserved to NULL). Return the total length of the string thats tried to create(source). |
+| [strlcat][ft_strlcat]	| Appends the string source to the dest string where **size -1** is the total size of string created. Returns the total length of the string thats was tried created, dest length + source length or size + source length if size is fewer than dest length. |
+| [strcmp][ft_strcmp]	| Compares the two given strings **s1** and **s2**. |
+| [strncmp][ft_strncmp]	| Compares **n** bytes of the string areas in **s1** and **s2**. |
 | ---- --- -- -| |
-| [strlen][ft_strlen]	| The cat run away from the water man |
-| [strnlen][ft_strnlen]	| The cat run away from the water man |
-| [strclen][ft_strclen]	| The cat run away from the water man |
-| [strslen][ft_strslen]	| The cat run away from the water man |
+| [strlen][ft_strlen]	| Returns the length of the string |
+| [strnlen][ft_strnlen]	| Returns the length of the string until **n** or NULL type is found |
+| [strclen][ft_strclen]	| Returns the length of the string until first instance of **c** type or NULL type. |
+| [strslen][ft_strslen]	| Returns the length of the string until first instance of the **substr** string. |
 | ---- --- -- -| |
-| [strchr][ft_strchr]	| The cat run away from the water man |
-| [strrchr][ft_strrchr]	| The cat run away from the water man |
-| [strstr][ft_strstr]	| The cat run away from the water man |
-| [strnstr][ft_strnstr]	| The cat run away from the water man |
+| [strchr][ft_strchr]	| Scans the string for the first instance of the **c** type. Returns a pointer to the matching byte or NULL if **c** is not found. |
+| [strrchr][ft_strrchr]	| Scans the string for the first instance of the **c** type from the last byte('\0') to the first. Returns a pointer to the matching byte or NULL if the byte is not found. |
+| [strstr][ft_strstr]	| Scans the string for the first instance of the **substr** string. Returns a pointer to the first character of the matching strings. |
+| [strnstr][ft_strnstr]	| Scans **n** bytes of the string for the first instance of the **substr** string. Returns a pointer to the frist character of the matching strings. |
 | ---- --- -- -| |
-| [calloc][ft_calloc]	| The cat run away from the water man |
-| [strdup][ft_strdup]	| The cat run away from the water man |
-| [substr][ft_substr]	| The cat run away from the water man |
-| [strjoin][ft_strjoin]	| The cat run away from the water man |
-| [strtrim][ft_strtrim]	| The cat run away from the water man |
-| [split][ft_split]		| The cat run away from the water man |
-| [strmapi][ft_strmapi]	| The cat run away from the water man |
+| [calloc][ft_calloc]	| Allocates **size** bytes and sets the allocate memory with zeros('\0'). Returns a pointer to the first byte of the allocated memory |
+| [strdup][ft_strdup]	| Allocates and copies the given string to the allocated string. Returns a pointer to the new string. |
+| [substr][ft_substr]	| Allocates and copies a substring terminated in NULL of the given string from **start** until **len** |
+| [strjoin][ft_strjoin]	| Allocates **s1** len + **s2** len and copies the **s1 to the allocated string and then appends **s2** to it. Returns a pointer to the start of the new string. |
+| [strtrim][ft_strtrim]	| Allocates and copies the given string without the **set** in the start and the end of the new string. |
+| [split][ft_split]		| Allocates a array of strings all terminated by '\0' including the array itself (NULL)obtained by spliting **s** using the character **c** as a delimiter. |
+| [strmapi][ft_strmapi]	| Applies the function ’f’ to each character of the string ’s’ to create a new string resulting from successive applications of ’f’. |
 
 
 [ft_bzero]: # "42everywhere"
