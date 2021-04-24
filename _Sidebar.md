@@ -1,5 +1,5 @@
 # side
- * [Home](./Home.md "Home")
- * [Libft](./libft1.md "libft sorted by header type")
- * three
-   * three.one
+* [Home](./Home "Home")
+* **Libft by**
+	* [header](./libft1 "libft sorted by header type")
+	* [funcionality](# "libft sorted by funcionality.")

@@ -44,42 +44,41 @@ Sorting by header type
 | [strmapi][ft_strmapi]	| Applies the function ’f’ to each character of the string ’s’ to create a new string resulting from successive applications of ’f’. |
 
 
-[ft_bzero]: ../string/# "ft_bzero"
-[ft_memset]: ../string/ft_memset.c "ft_memset"
-[ft_memcpy]: ../string/ft_memcpy.c "ft_memcpy"
-[ft_memccpy]: ../string/ft_memccpy.c "ft_memccpy"
-[ft_memmove]: ../string/ft_memmove.c "ft_memmove"
-[ft_memcmp]: ../string/ft_memcmp.c "ft_memcmp"
-[ft_memchr]: ../string/ft_memchr.c "ft_memchr"
-[ft_memdel]: ../string/ft_memdel.c "ft_memdel"
+[ft_bzero]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_memchr.c "ft_bzero"
+[ft_memset]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_memset.c "ft_memset"
+[ft_memcpy]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_memcpy.c "ft_memcpy"
+[ft_memccpy]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_memccpy.c "ft_memccpy"
+[ft_memmove]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_memmove.c "ft_memmove"
+[ft_memcmp]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_memcmp.c "ft_memcmp"
+[ft_memchr]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_memchr.c "ft_memchr"
+[ft_memdel]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_memdel.c "ft_memdel"
 
+[ft_strcpy]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strcpy.c "ft_strcpy"
+[ft_strcat]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strcat.c "ft_strcat"
+[ft_strncpy]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strncat.c "ft_strncat"
+[ft_strncat]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strncat.c "ft_strncat"
+[ft_strlcpy]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strlcpy.c "ft_strlcpy"
+[ft_strlcat]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strlacat.c "ft_strlacat"
+[ft_strcmp]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strcmp.c "ft_strcmp"
+[ft_strncmp]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strncmp.c "ft_strncmp"
 
-[ft_strcpy]: # "42everywhere"
-[ft_strcat]: # "42everywhere"
-[ft_strlcpy]: # "42everywhere"
-[ft_strlcat]: # "42everywhere"
-[ft_strncpy]: # "42everywhere"
-[ft_strncat]: # "42everywhere"
-[ft_strcmp]: # "42everywhere"
-[ft_strncmp]: # "42everywhere"
+[ft_strlen]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strlen.c "ft_strlen"
+[ft_strnlen]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strnlen.c "ft_strnlen"
+[ft_strclen]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strclen.c "ft_strclen"
+[ft_strslen]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strslen.c "ft_strslen"
 
-[ft_strlen]: # "42everywhere"
-[ft_strnlen]: # "42everywhere"
-[ft_strclen]: # "42everywhere"
-[ft_strslen]: # "42everywhere"
+[ft_strchr]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strchr.c  "ft_strchr"
+[ft_strrchr]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strrchr.c  "ft_strrchr"
+[ft_strstr]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strstr.c  "ft_strstr"
+[ft_strnstr]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strnstr.c  "ft_strnstr"
 
-[ft_strchr]: # "42everywhere"
-[ft_strrchr]: # "42everywhere"
-[ft_strstr]: # "42everywhere"
-[ft_strnstr]: # "42everywhere"
-
-[ft_calloc]: # "42everywhere"
-[ft_strdup]: # "42everywhere"
-[ft_substr]: # "42everywhere"
-[ft_strjoin]: # "42everywhere"
-[ft_strtrim]: # "42everywhere"
-[ft_split]: # "42everywhere"
-[ft_strmapi]: # "42everywhere"
+[ft_calloc]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_calloc.c "ft_calloc"
+[ft_strdup]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strdup.c "ft_strdup"
+[ft_substr]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_substr.c "ft_substr"
+[ft_strjoin]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strjoin.c "ft_strjoin"
+[ft_strtrim]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strtrim.c "ft_strtrim"
+[ft_split]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_split.c "ft_split"
+[ft_strmapi]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_strmapi.c "ft_strmapi"
 
 ## Put
 
@@ -97,17 +96,17 @@ Sorting by header type
 | [putendl_fd][ft_putendl_fd]	| Output a string with a linebreak in the end on a given filedescriptor **fd**|
 | [putnbr_fd][ft_putstr_fd]	| Output a integer value on a given filedescriptor **fd**|
 
-[ft_putchar]: # "put"
-[ft_putstr]: # "put"
-[ft_putnstr]: # "put"
-[ft_putcstr]: # "put"
-[ft_putsstr]: # "put"
-[ft_putnbr]: # "put"
+[ft_putchar]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/put/ft_putchar.cft_putchar "ft_putchar"
+[ft_putstr]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/put/ft_putstr.c "ft_putstr"
+[ft_putnstr]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/put/ft_putnstr.c "ft_putnstr"
+[ft_putcstr]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/put/ft_putcstr.c "ft_putcstr"
+[ft_putsstr]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/put/ft_strsstr.c "ft_strsstr"
+[ft_putnbr]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/put/ft_putnbr.c "ft_putnbr"
 
-[ft_putchar_fd]: # "put"
-[ft_putstr_fd]: # "put"
-[ft_putendl_fd]: # "put"
-[ft_putnbr_fd]: # "put"
+[ft_putchar_fd]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/put/ft_putchar_fd.c "ft_putchar_fd"
+[ft_putstr_fd]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/put/ft_putstr.c "ft_putstr"
+[ft_putendl_fd]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/put/ft_putendl_fd.c "ft_putendl_fd"
+[ft_putnbr_fd]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/put/ft_putnbr_fd.c "ft_putnbr_fd"
 
 ## Ctype
 
@@ -125,17 +124,17 @@ Sorting by header type
 | [tolower][ft_tolower]		| Convert the character from uppercase to lowercase |
 | [toupper][ft_toupper]		| Convert the character from lowercase to uppercase |
 
-[ft_islower]: # "onetwo"
-[ft_isupper]: # "onetwo"
-[ft_isalpha]: # "onetwo"
-[ft_isdigit]: # "onetwo"
-[ft_isalnum]: # "onetwo"
-[ft_isascii]: # "onetwo"
-[ft_isxdigit]: # "onetwo"
-[ft_isspace]: # "onetwo"
-[ft_isprint]: # "onetwo"
-[ft_tolower]: # "onetwo"
-[ft_toupper]: # "onetwo"
+[ft_islower]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/ctype/ft_islower.c "ft_islower"
+[ft_isupper]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/ctype/ft_isupper.c "ft_isupper"
+[ft_isalpha]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/ctype/ft_isalpha.c "ft_isalpha"
+[ft_isdigit]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/ctype/ft_isdigit.c "ft_isdigit"
+[ft_isalnum]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/ctype/ft_isalnum.c "ft_isalnum"
+[ft_isascii]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/ctype/ft_isascii.c "ft_isascii"
+[ft_isxdigit]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/ctype/ft_isxdigit.c "ft_isxdigit"
+[ft_isspace]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/ctype/ft_isspace.c "ft_isspace"
+[ft_isprint]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/ctype/ft_isprint.c "ft_isprint"
+[ft_tolower]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/ctype/tolower.c "tolower"
+[ft_toupper]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/ctype/ft_toupper.c "ft_toupper"
 
 ## Conv
 
@@ -153,17 +152,17 @@ Sorting by header type
 | [unbrcpy][ft_unbrcpy]	| Converts a unsigned integer to a string from source to dest. |
 | [xnbrcpy][ft_xnbrcpy]	| Converts a hexadecimal to a string from source to dest. |
 
-[ft_atoi]: # "toi"
-[ft_itoa]: # "toi"
-[ft_utoa]: # "toi"
-[ft_xtoa]: # "toi"
-[ft_iwtoa]: # "toi"
-[ft_tochar]: # "toi"
-[ft_utochar]: # "toi"
-[ft_xtochar]: # "toi"
-[ft_nbrcpy]: # "toi"
-[ft_unbrcpy]: # "toi"
-[ft_xnbrcpy]: # "toi"
+[ft_atoi]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/conv/ft_atoi.c "ft_atoi"
+[ft_itoa]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/conv/ft_itoa.c "ft_itoa"
+[ft_utoa]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/conv/ft_utoa.c "ft_utoa"
+[ft_xtoa]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/conv/ft_xtoa.c "ft_xtoa"
+[ft_iwtoa]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/conv/ft_iwtoa.c "ft_iwtoa"
+[ft_tochar]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/conv/ft_tochar.c "ft_tochar"
+[ft_utochar]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/conv/ft_utochar.c "ft_utochar"
+[ft_xtochar]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/conv/ft_xtochar.c "ft_xtochar"
+[ft_nbrcpy]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/conv/ft_nbrcpy.c "ft_nbrcpy"
+[ft_unbrcpy]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/conv/ft_unbrcpy.c "ft_unbrcpy"
+[ft_xnbrcpy]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/conv/ft_xbrcpy.c "ft_xbrcpy"
 
 ## Lst
 
@@ -198,7 +197,7 @@ Sorting by header type
 | [unbrlen][ft_unbrlen]		| Returns a number of digits of a unsigned integer number |
 | [xnbrlen][ft_xnbrlen]		| Returns a number of digits of a hexadecimal number |
 
-[ft_abs]: # "math"
-[ft_nbrlen]: # "math"
-[ft_unbrlen]: # "math"
-[ft_xnbrlen]: # "math"
+[ft_abs]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/math/ft_abs.c "ft_abs"
+[ft_nbrlen]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/math/ft_nbrlen.c "ft_nbrlen"
+[ft_unbrlen]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/math/ft_ubrlen.c "ft_ubrlen"
+[ft_xnbrlen]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/math/ft_xbrlen.c "ft_xbrlen"
