@@ -1,4 +1,4 @@
-# Libft
+	# Libft
 
 Sorting by header type
 >ex: `type.h`
@@ -44,14 +44,14 @@ Sorting by header type
 | [strmapi][ft_strmapi]	| Applies the function ’f’ to each character of the string ’s’ to create a new string resulting from successive applications of ’f’. |
 
 
-[ft_bzero]: # "42everywhere"
-[ft_memset]: # "42everywhere"
-[ft_memcpy]: # "42everywhere"
-[ft_memccpy]: # "42everywhere"
-[ft_memmove]: # "42everywhere"
-[ft_memcmp]: # "42everywhere"
-[ft_memchr]: # "42everywhere"
-[ft_memdel]: # "42everywhere"
+[ft_bzero]: ../string/# "ft_bzero"
+[ft_memset]: ../string/ft_memset.c "ft_memset"
+[ft_memcpy]: ../string/ft_memcpy.c "ft_memcpy"
+[ft_memccpy]: ../string/ft_memccpy.c "ft_memccpy"
+[ft_memmove]: ../string/ft_memmove.c "ft_memmove"
+[ft_memcmp]: ../string/ft_memcmp.c "ft_memcmp"
+[ft_memchr]: ../string/ft_memchr.c "ft_memchr"
+[ft_memdel]: ../string/ft_memdel.c "ft_memdel"
 
 
 [ft_strcpy]: # "42everywhere"
@@ -113,17 +113,17 @@ Sorting by header type
 
 | Name	| Description		|
 | ----	| -----------		|
-| [islower][ft_islower]		| Check if character is lowercase letter|
-| [isupper][ft_isupper]		| Check if character is uppercase letter|
-| [isalpha][ft_isalpha]		| Check if character is an alphabet letter|
-| [isdigit][ft_isdigit]		| Check if character is decimal digit letter|
-| [isalnum][ft_isalnum]		| Check if character is an alphabet letter or decimal digit letter|
-| [isascii][ft_isascii]		| Check if character is an ascii(0 - 127) letter|
-| [isxdigit][ft_isxdigit]	| Check if character is a hexadecimal digit letter|
-| [isspace][ft_isspace]		| Check if character is a white-space letter|
-| [isprint][ft_isprint]		| Check if character is a pritable letter|
-| [tolower][ft_tolower]		| Convert the character from uppercase to lowercase|
-| [toupper][ft_toupper]		| Convert the character from lowercase to uppercase|
+| [islower][ft_islower]		| Check if character is lowercase letter |
+| [isupper][ft_isupper]		| Check if character is uppercase letter |
+| [isalpha][ft_isalpha]		| Check if character is an alphabet letter |
+| [isdigit][ft_isdigit]		| Check if character is decimal digit letter |
+| [isalnum][ft_isalnum]		| Check if character is an alphabet letter or decimal digit letter |
+| [isascii][ft_isascii]		| Check if character is an ascii(0 - 127) letter |
+| [isxdigit][ft_isxdigit]	| Check if character is a hexadecimal digit letter |
+| [isspace][ft_isspace]		| Check if character is a white-space letter |
+| [isprint][ft_isprint]		| Check if character is a pritable letter |
+| [tolower][ft_tolower]		| Convert the character from uppercase to lowercase |
+| [toupper][ft_toupper]		| Convert the character from lowercase to uppercase |
 
 [ft_islower]: # "onetwo"
 [ft_isupper]: # "onetwo"
@@ -141,17 +141,17 @@ Sorting by header type
 
 | Name	| Description		|
 | ----	| -----------		|
-| [atoi][ft_atoi]		| Check if character is lowercase letter|
-| [itoa][ft_itoa]		| Check if character is lowercase letter|
-| [utoa][ft_utoa]		| Check if character is lowercase letter|
-| [xtoa][ft_xtoa]		| Check if character is lowercase letter|
-| [iwtoa][ft_iwtoa]		| Check if character is lowercase letter|
-| [tochar][ft_tochar]		| Check if character is lowercase letter|
-| [utochar][ft_utochar]		| Check if character is lowercase letter|
-| [xtochar][ft_xtochar]		| Check if character is lowercase letter|
-| [nbrcpy][ft_nbrcpy]		| Check if character is lowercase letter|
-| [unbrcpy][ft_unbrcpy]		| Check if character is lowercase letter|
-| [xnbrcpy][ft_xnbrcpy]		| Check if character is lowercase letter|
+| [atoi][ft_atoi]		| Converts a string with digits to a integer. |
+| [itoa][ft_itoa]		| Returns a allocated string converted from a integer. |
+| [utoa][ft_utoa]		| Returns a allocated string converted from a unsgined integer. |
+| [xtoa][ft_xtoa]		| Returns a allocated string converted from a hexadecimal. |
+| [iwtoa][ft_iwtoa]		| Returns a allocated string with minimum size converted from a integer. |
+| [tochar][ft_tochar]	| Converts the ones of a integer into a char. |
+| [utochar][ft_utochar]	| Converts the ones of a unsigned integer into a char. |
+| [xtochar][ft_xtochar]	| Converts the ones of a hexadecimal into a char. |
+| [nbrcpy][ft_nbrcpy]	| Converts a integer to a string from source to dest. |
+| [unbrcpy][ft_unbrcpy]	| Converts a unsigned integer to a string from source to dest. |
+| [xnbrcpy][ft_xnbrcpy]	| Converts a hexadecimal to a string from source to dest. |
 
 [ft_atoi]: # "toi"
 [ft_itoa]: # "toi"
@@ -169,15 +169,15 @@ Sorting by header type
 
 | Name	| Description		|
 | ----	| -----------		|
-| [lstadd_back][ft_lstadd_back]		| Check if character is lowercase letter|
-| [lstadd_front][ft_lstadd_front]	| Check if character is lowercase letter|
-| [lstclear][ft_lstclear]			| Check if character is lowercase letter|
-| [lstdelone][ft_lstdelone]			| Check if character is lowercase letter|
-| [lstiter][ft_lstiter]				| Check if character is lowercase letter|
-| [lstlast][ft_lstlast]				| Check if character is lowercase letter|
-| [lstmap][ft_lstmap]				| Check if character is lowercase letter|
-| [lstnew][ft_lstnew]				| Check if character is lowercase letter|
-| [lstsize][ft_lstsize]				| Check if character is lowercase letter|
+| [lstnew][ft_lstnew]				| Allocates and returns a new element. The variable 'content' is initialized with the value of the parameter 'content'. The variable 'next' ins initialized to NULL. |
+| [lstadd_front][ft_lstadd_front]	| Adds the element 'new' at the beginning of the list. |
+| [lstadd_back][ft_lstadd_back]		| Adds the element 'new' at the end of the list. |
+| [lstclear][ft_lstclear]			| Deletes and free the given element and every sucessor of that element, using the function 'del' and free. |
+| [lstdelone][ft_lstdelone]			| Takes as a parameter an element and frees the memory of the element's content using the function 'del' given as a parameter and free the element. |
+| [lstiter][ft_lstiter]				| Iterates the list 'lst' and applies the function 'f' to the content of each element. |
+| [lstlast][ft_lstlast]				| Returns the last element of the list. |
+| [lstmap][ft_lstmap]				| Iterates the list 'lst' and applies the function 'f' to the content of each element. Creates a new list resulting of the successive applications of the function 'f'. The 'del' function is used to delete the content of an element if needed. |
+| [lstsize][ft_lstsize]				| Counts the number of elements in a list. |
 
 [ft_lstadd_back]: # "lst"
 [ft_lstadd_front]: # "lst"
@@ -193,10 +193,10 @@ Sorting by header type
 
 | Name	| Description		|
 | ----	| -----------		|
-| [abs][ft_abs]				| Check if character is lowercase letter|
-| [nbrlen][ft_nbrlen]		| Check if character is lowercase letter|
-| [unbrlen][ft_unbrlen]		| Check if character is lowercase letter|
-| [xnbrlen][ft_xnbrlen]		| Check if character is lowercase letter|
+| [abs][ft_abs]				| Returns a module of the given number |
+| [nbrlen][ft_nbrlen]		| Returns a number of digits of a integer number|
+| [unbrlen][ft_unbrlen]		| Returns a number of digits of a unsigned integer number |
+| [xnbrlen][ft_xnbrlen]		| Returns a number of digits of a hexadecimal number |
 
 [ft_abs]: # "math"
 [ft_nbrlen]: # "math"
