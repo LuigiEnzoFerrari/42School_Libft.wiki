@@ -1,7 +1,6 @@
-	# Libft
+# Libft
 
-Sorting by header type
->ex: `type.h`
+All functions in libft with their respective names and description grouped by header type.
 
 ## String
 
@@ -44,7 +43,7 @@ Sorting by header type
 | [strmapi][ft_strmapi]	| Applies the function ’f’ to each character of the string ’s’ to create a new string resulting from successive applications of ’f’. |
 
 
-[ft_bzero]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_memchr.c "ft_bzero"
+[ft_bzero]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_bzero.c "ft_bzero"
 [ft_memset]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_memset.c "ft_memset"
 [ft_memcpy]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_memcpy.c "ft_memcpy"
 [ft_memccpy]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/string/ft_memccpy.c "ft_memccpy"
