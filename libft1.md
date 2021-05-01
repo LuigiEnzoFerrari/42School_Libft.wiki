@@ -8,10 +8,10 @@ All functions in libft with their respective names and description grouped by he
 | ----	| -----------	| 
 | [bzero][ft_bzero]		| Erases the data in the **n** bytes of the memory, by write zeros('\0') to that area. |
 | [memset][ft_memset]	| Fills the data in the **n** bytes of the memory, by write **c** type to that area. |
-| [memcpy][ft_memcpy]	| Copies **n** bytes of the memory from source to dest |
-| [memccpy][ft_memccpy]	| Copies **n** bytes of the memory from source to dest, stops if the **c** type is found |
-| [memmove][ft_memmove]	| Copies **n** bytes of the memory from source to dest, the copy is done in reverse order to avoid overlapping |
-| [memcmp][ft_memcmp]	| Compares **n** bytes of the memory areas in **s1** and **s2** |
+| [memcpy][ft_memcpy]	| Copies **n** bytes of the memory from source to dest. |
+| [memccpy][ft_memccpy]	| Copies **n** bytes of the memory from source to dest, stops if the **c** type is found. |
+| [memmove][ft_memmove]	| Copies **n** bytes of the memory from source to dest, the copy is done in reverse order to avoid overlapping. |
+| [memcmp][ft_memcmp]	| Compares **n** bytes of the memory areas in **s1** and **s2**. |
 | [memchr][ft_memchr]	| Scans **n** bytes of the memory for the first instance of **c** type. Returns a pointer to the matching byte or NULL if **c** is not found. |
 | [memdel][ft_memdel]	| Free the given memory and then puts the pointer to NULL |
 | ---- --- -- -| |
@@ -24,7 +24,7 @@ All functions in libft with their respective names and description grouped by he
 | [strcmp][ft_strcmp]	| Compares the two given strings **s1** and **s2**. |
 | [strncmp][ft_strncmp]	| Compares **n** bytes of the string areas in **s1** and **s2**. |
 | ---- --- -- -| |
-| [strlen][ft_strlen]	| Returns the length of the string |
+| [strlen][ft_strlen]	| Returns the length of the string. |
 | [strnlen][ft_strnlen]	| Returns the length of the string until **n** or NULL type is found |
 | [strclen][ft_strclen]	| Returns the length of the string until first instance of **c** type or NULL type. |
 | [strslen][ft_strslen]	| Returns the length of the string until first instance of the **substr** string. |
@@ -34,10 +34,10 @@ All functions in libft with their respective names and description grouped by he
 | [strstr][ft_strstr]	| Scans the string for the first instance of the **substr** string. Returns a pointer to the first character of the matching strings. |
 | [strnstr][ft_strnstr]	| Scans **n** bytes of the string for the first instance of the **substr** string. Returns a pointer to the frist character of the matching strings. |
 | ---- --- -- -| |
-| [calloc][ft_calloc]	| Allocates **size** bytes and sets the allocate memory with zeros('\0'). Returns a pointer to the first byte of the allocated memory |
+| [calloc][ft_calloc]	| Allocates **size** bytes and sets the allocate memory with zeros('\0'). Returns a pointer to the first byte of the allocated memory. |
 | [strdup][ft_strdup]	| Allocates and copies the given string to the allocated string. Returns a pointer to the new string. |
-| [substr][ft_substr]	| Allocates and copies a substring terminated in NULL of the given string from **start** until **len** |
-| [strjoin][ft_strjoin]	| Allocates **s1** len + **s2** len and copies the **s1 to the allocated string and then appends **s2** to it. Returns a pointer to the start of the new string. |
+| [substr][ft_substr]	| Allocates and copies a substring terminated in NULL of the given string from **start** until **len**. |
+| [strjoin][ft_strjoin]	| Allocates **s1** len + **s2** len and copies the **s1** to the allocated string and then appends **s2** to it. Returns a pointer to the start of the new string. |
 | [strtrim][ft_strtrim]	| Allocates and copies the given string without the **set** in the start and the end of the new string. |
 | [split][ft_split]		| Allocates a array of strings all terminated by '\0' including the array itself (NULL)obtained by spliting **s** using the character **c** as a delimiter. |
 | [strmapi][ft_strmapi]	| Applies the function ’f’ to each character of the string ’s’ to create a new string resulting from successive applications of ’f’. |
@@ -90,10 +90,10 @@ All functions in libft with their respective names and description grouped by he
 | [putsstr][ft_putsstr]	| Output a string on the screen until a substring **s** is find it|
 | [putnbr][ft_putnbr]	| Output a integer value on the screen |
 | ---- --- -- -| |
-| [putchar_fd][ft_putchar_fd]	| Output a character on a given filedescriptor **fd**|
-| [putstr_fd][ft_putstr_fd]	| Output a string on a given filedescriptor **fd**|
-| [putendl_fd][ft_putendl_fd]	| Output a string with a linebreak in the end on a given filedescriptor **fd**|
-| [putnbr_fd][ft_putstr_fd]	| Output a integer value on a given filedescriptor **fd**|
+| [putchar_fd][ft_putchar_fd]	| Output a character on a given filedescriptor **fd**.|
+| [putstr_fd][ft_putstr_fd]	| Output a string on a given filedescriptor **fd**.|
+| [putendl_fd][ft_putendl_fd]	| Output a string with a linebreak in the end on a given filedescriptor **fd**.|
+| [putnbr_fd][ft_putstr_fd]	| Output a integer value on a given filedescriptor **fd**.|
 
 [ft_putchar]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/put/ft_putchar.cft_putchar "ft_putchar"
 [ft_putstr]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/put/ft_putstr.c "ft_putstr"
@@ -111,17 +111,17 @@ All functions in libft with their respective names and description grouped by he
 
 | Name	| Description		|
 | ----	| -----------		|
-| [islower][ft_islower]		| Check if character is lowercase letter |
-| [isupper][ft_isupper]		| Check if character is uppercase letter |
-| [isalpha][ft_isalpha]		| Check if character is an alphabet letter |
-| [isdigit][ft_isdigit]		| Check if character is decimal digit letter |
-| [isalnum][ft_isalnum]		| Check if character is an alphabet letter or decimal digit letter |
-| [isascii][ft_isascii]		| Check if character is an ascii(0 - 127) letter |
-| [isxdigit][ft_isxdigit]	| Check if character is a hexadecimal digit letter |
-| [isspace][ft_isspace]		| Check if character is a white-space letter |
-| [isprint][ft_isprint]		| Check if character is a pritable letter |
-| [tolower][ft_tolower]		| Convert the character from uppercase to lowercase |
-| [toupper][ft_toupper]		| Convert the character from lowercase to uppercase |
+| [islower][ft_islower]		| Check if character is lowercase letter. |
+| [isupper][ft_isupper]		| Check if character is uppercase letter. |
+| [isalpha][ft_isalpha]		| Check if character is an alphabet letter. |
+| [isdigit][ft_isdigit]		| Check if character is decimal digit letter. |
+| [isalnum][ft_isalnum]		| Check if character is an alphabet letter or decimal digit letter. |
+| [isascii][ft_isascii]		| Check if character is an ascii(0 - 127) letter. |
+| [isxdigit][ft_isxdigit]	| Check if character is a hexadecimal digit letter. |
+| [isspace][ft_isspace]		| Check if character is a white-space letter. |
+| [isprint][ft_isprint]		| Check if character is a pritable letter. |
+| [tolower][ft_tolower]		| Convert the character from uppercase to lowercase. |
+| [toupper][ft_toupper]		| Convert the character from lowercase to uppercase. |
 
 [ft_islower]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/ctype/ft_islower.c "ft_islower"
 [ft_isupper]: https://github.com/LuigiEnzoFerrari/42School_Libft/blob/main/ctype/ft_isupper.c "ft_isupper"
