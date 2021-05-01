@@ -1,3 +1,3 @@
-# Footer
+# Contacts
 
-[![one](https://github.com/LuigiEnzoFerrari/material-design-icons/blob/main/src/github/actions/SVG/Github-wiki.svg)](https://github.com/LuigiEnzoFerrari/ft_printf/wiki)
+[Lenzo-pe#7218](# "Discord")
